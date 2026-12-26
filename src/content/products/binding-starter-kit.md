@@ -5,7 +5,7 @@ currency: USD
 image: /products/binding-starter-kit.svg
 imageAlt: Open kraft box with a needle, an awl, thread spools and folded paper
 summary: Everything to sew your first three notebooks at the kitchen table, with a 24-page printed guide.
-category: tools
+category: brewinggear
 paymentLink: https://buy.stripe.com/REPLACE_ME
 paymentLinkTest: https://buy.stripe.com/test_REPLACE_ME
 soldOut: true

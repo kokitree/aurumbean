@@ -5,6 +5,6 @@ import ShopView from '../../components/ShopView.astro';
 import { sortProducts } from '../../lib/shop';
 const products = sortProducts(await getCollection('products'));
 ---
-<Layout title="Shop" description="Every notebook, paper pad, desk piece and binding tool we sell, with prices.">
+<Layout title="Shop" description="All the coffee beans and beyond.">
 	<ShopView products={products} heading="The shop" intro="All the beans and beyond." />
 </Layout>
