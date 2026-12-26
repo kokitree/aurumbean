@@ -3,9 +3,9 @@
 // as you would answer a customer by email: real numbers, real countries, real days.
 
 export const store = {
-	name: 'Aurum Bean',
+	name: 'Phnom Penh-based coffee bean supplier',
 	// Short name for the header wordmark.
-	short: 'AurumBean',
+	short: 'Aurum Bean',
 	tagline: 'We supply the most sought-after beans from the Central Highlands to your café door in Cambodia.',
 	description:
 		'We supply the most sought-after beans from the Central Highlands to your café door in Cambodia.',
@@ -28,7 +28,7 @@ export const store = {
 	nav: [
 		{ label: 'Shop', href: '/shop/' },
 		{ label: 'About', href: '/about/' },
-		{ label: 'Shipping and returns', href: '/shipping/' },
+		{ label: 'Delivery', href: '/shipping/' },
 		{ label: 'Contact', href: '/contact/' },
 	],
 };
