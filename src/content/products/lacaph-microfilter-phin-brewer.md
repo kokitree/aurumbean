@@ -2,11 +2,11 @@
 title: Lacàph Microfilter Phin Brewer
 price: 15
 currency: USD
-image: /products/lacaph-microfilter-phin-brewer
+image: /products/lacaph-microfilter-phin-brewer.png
 imageAlt: This Vietnamese Lacàph microfilter phin brewer allows you to make authentic Vietnamese coffee.
 summary: This Vietnamese Lacàph microfilter phin brewer allows you to make authentic Vietnamese coffee using the traditional filter method.
 category: brewinggear
-soldOut: true
+soldOut: false
 order: 7
 ---
 

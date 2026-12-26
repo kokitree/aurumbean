@@ -9,20 +9,14 @@ import { url } from '../lib/shop';
 		<p>{store.hours}</p>
 	</div>
 	<div class="wrap contact">
-		<a class="mail" href={`mailto:${store.email}`}>{store.email}</a>
+		<a class="mail" href={`mailto:hello@aurumbean.com}`}>{store.email}</a>
 		<dl>
 			<div>
 				<dt>About an order</dt>
-				<dd>Send it from the email address you paid with and include the product name. The Stripe receipt in your inbox has everything else we need.</dd>
+				<dd>Send it from the email address you paid with and include the product name.</dd>
 			</div>
 			<div>
-				<dt>About a product</dt>
-				<dd>Every product page has an Ask box that answers from the page itself. If the page does not cover it, email us and we will add the answer to the page.</dd>
-			</div>
-			<div>
-				<dt>Returns and damaged parcels</dt>
-				<dd>Read <a href={url('/shipping/')}>shipping and returns</a> first, then email us with a photo if something arrived damaged.</dd>
-			</div>
+
 			<div>
 				<dt>Workshop</dt>
 				<dd>{store.location}. We do not have a shop front, so we cannot take visitors or collections.</dd>

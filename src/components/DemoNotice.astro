@@ -10,7 +10,7 @@ const states = products.map(buyState);
 const anyReal = states.some((s) => s.kind === 'buy');
 ---
 {!anyReal && (
-	<p class="notice">Demo store: checkout is not connected yet. Nothing here can be bought. <a href="https://github.com/fengyiqicoder/astro-ai-shop#set-up-stripe">How to connect Stripe</a></p>
+	<p class="notice">Order via Telegram: +855 98 444 395. <a href={url('/shipping/')}>Delivery</a></p>
 )}
 {anyReal && stripeMode === 'test' && (
 	<p class="notice">Order via Telegram: +855 98 444 395. <a href={url('/shipping/')}>Delivery</a></p>
