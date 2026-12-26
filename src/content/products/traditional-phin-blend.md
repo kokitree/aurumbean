@@ -2,7 +2,7 @@
 title: Traditional Phin Blend
 price: 24.90
 currency: USD
-image: /products/Traditional_Phin_Blend.png
+image: /products/traditional-phin-blend.png
 imageAlt: Traditional Phin Blend we dark roast single-origin Robusta beans
 summary: Traditional Phin Blend we dark roast single-origin Robusta beans
 category: coffeebeans
