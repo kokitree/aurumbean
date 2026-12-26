@@ -20,10 +20,9 @@ export const store = {
 	locale: 'en-US',
 	// Categories in the order the shop shows them. `id` must match `category:` in product files.
 	categories: [
-		{ id: 'notebooks', label: 'Notebooks' },
-		{ id: 'paper', label: 'Paper' },
-		{ id: 'desk', label: 'Desk' },
-		{ id: 'tools', label: 'Binding tools' },
+		{ id: 'coffeebeans', label: 'Coffee Beans' },
+		{ id: 'brewinggear', label: 'Brewing Gear' },
+		{ id: 'bunledgifts', label: 'Bundles & Gift Sets' },
 	],
 	nav: [
 		{ label: 'Shop', href: '/shop/' },
