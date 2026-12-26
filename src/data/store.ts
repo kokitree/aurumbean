@@ -3,14 +3,14 @@
 // as you would answer a customer by email: real numbers, real countries, real days.
 
 export const store = {
-	name: 'Quire Bindery',
+	name: 'Aurum Bean',
 	// Short name for the header wordmark.
-	short: 'Quire',
-	tagline: 'Hand-sewn notebooks and the desk things that go with them.',
+	short: 'AurumBean',
+	tagline: 'We supply the most sought-after beans from the Central Highlands to your café door in Cambodia.',
 	description:
-		'Quire Bindery is a two-person bindery that sews notebooks by hand and makes a short list of desk goods. Every product ships from our workshop.',
+		'We supply the most sought-after beans from the Central Highlands to your café door in Cambodia.',
 	email: 'hello@quire.example',
-	location: 'Providence, Rhode Island, USA',
+	location: 'Phnom Penh, Cambodia',
 	// Shown on the contact page. Leave empty to hide.
 	hours: 'We answer email Monday to Friday, usually within one working day.',
 	currency: 'USD',
