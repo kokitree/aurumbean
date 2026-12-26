@@ -6,10 +6,7 @@ image: /products/Traditional_Phin_Blend.png
 imageAlt: Traditional Phin Blend we dark roast single-origin Robusta beans
 summary: Traditional Phin Blend we dark roast single-origin Robusta beans
 category: coffeebeans
-paymentLink: https://buy.stripe.com/REPLACE_ME
-paymentLinkTest: https://buy.stripe.com/test_eVq00bgSi8Bzak74bs6sw01
 featured: true
-askPlaceholder: Will a broad fountain pen nib bleed through?
 order: 1
 specs:
   - { label: Roast, value: "Dark" }
