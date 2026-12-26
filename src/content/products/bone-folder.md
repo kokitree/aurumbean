@@ -4,7 +4,7 @@ price: 29.9
 currency: USD
 image: /products/lacaph-phin-combo.png
 imageAlt: The Lacàph Phin Combo
-summary: The Lacàph Phin Combo pairs the Signature Phin Blend’s rich, balanced flavors of dark chocolate, hazelnuts, and light fruit acidity with the precision of the Microfilter Phin Brewer for a perfect brew.
+summary: The Lacàph Phin Combo pairs the Signature Phin Blend’s rich
 category: bunledgifts
 order: 6
 specs:
