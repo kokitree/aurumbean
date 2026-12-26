@@ -9,7 +9,7 @@ export const store = {
 	tagline: 'We supply the most sought-after beans from the Central Highlands to your café door in Cambodia.',
 	description:
 		'We supply the most sought-after beans from the Central Highlands to your café door in Cambodia.',
-	email: 'hello@quire.example',
+	email: 'hello@aurumbean.com',
 	location: 'Phnom Penh, Cambodia',
 	// Shown on the contact page. Leave empty to hide.
 	hours: 'We answer email Monday to Friday, usually within one working day.',

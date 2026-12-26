@@ -9,14 +9,12 @@ import { url } from '../lib/shop';
 		<p>{store.hours}</p>
 	</div>
 	<div class="wrap contact">
-		<a class="mail" href={`mailto:hello@aurumbean.com}`}>{store.email}</a>
+		<a class="mail" href={`mailto:${store.email}`}>{store.email}</a>
 		<dl>
 			<div>
 				<dt>About an order</dt>
 				<dd>Send it from the email address you paid with and include the product name.</dd>
 			</div>
-			<div>
-
 			<div>
 				<dt>Workshop</dt>
 				<dd>{store.location}. We do not have a shop front, so we cannot take visitors or collections.</dd>
