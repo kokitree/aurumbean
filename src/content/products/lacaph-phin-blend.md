@@ -1,6 +1,6 @@
 ---
 title: Lacàph Phin Blend
-price: 8
+price: 9
 currency: USD
 image: /products/lacaph-phin-blend.png
 imageAlt: High-quality Robusta beans grown in the fertile red basalt soil of Ðắk Nông Province
@@ -15,6 +15,8 @@ specs:
   - { label: Elevation, value: "980–1100 m" }
   - { label: Process, value: "Natural, Honey" }
 ---
+
+250g pack: $9
 
 85% Robusta • 15% Arabica
 

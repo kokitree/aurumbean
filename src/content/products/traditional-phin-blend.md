@@ -1,6 +1,6 @@
 ---
 title: Traditional Phin Blend
-price: 24.90
+price: 6.5
 currency: USD
 image: /products/traditional-phin-blend.png
 imageAlt: Traditional Phin Blend we dark roast single-origin Robusta beans
@@ -17,6 +17,11 @@ specs:
 ---
 
 Celebrating ‘cà phê phin’ nostalgia, for Traditional Phin Blend we dark roast single-origin Robusta beans for notes of cacao nibs and nuts with a syrupy mouthfeel.
+
+Pack:
+
+> 250g:  $6.50
+> 1kg: $24.00 
 
 Brewing methods:
 
