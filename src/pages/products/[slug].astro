@@ -3,7 +3,6 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import Price from '../../components/Price.astro';
 import BuyBox from '../../components/BuyBox.astro';
-import AskProduct from '../../components/AskProduct.astro';
 import ProductGrid from '../../components/ProductGrid.astro';
 import { store } from '../../data/store';
 import { url, categoryLabel, sortProducts, buyState, type Product } from '../../lib/shop';
@@ -42,19 +41,12 @@ const jsonLd = {
 		seller: { '@type': 'Organization', name: store.name },
 	},
 };
-const faqLd = d.faq.length
-	? {
-			'@context': 'https://schema.org',
-			'@type': 'FAQPage',
-			mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-		}
-	: null;
+
 const ld = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 ---
 <Layout title={d.title} description={d.summary} image={d.image} type="product">
 	<Fragment slot="head">
 		<script type="application/ld+json" set:html={ld(jsonLd)} />
-		{faqLd && <script type="application/ld+json" set:html={ld(faqLd)} />}
 		<meta property="product:price:amount" content={d.price.toFixed(2)} />
 		<meta property="product:price:currency" content={d.currency} />
 	</Fragment>
@@ -101,25 +93,6 @@ const ld = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 			</div>
 		</article>
 
-		<section class="qa" aria-label="Questions">
-			<div>
-				<h2>Questions people ask</h2>
-				{d.faq.length ? (
-					<div class="faq">
-						{d.faq.map((f, i) => (
-							<details open={i === 0}>
-								<summary>{f.q}</summary>
-								<p>{f.a}</p>
-							</details>
-						))}
-					</div>
-				) : (
-					<p class="soft">No questions yet. Ask one in the box.</p>
-				)}
-				<p class="soft policy">Shipping, returns and payment: <a href={url('/shipping/')}>read the policy</a>.</p>
-			</div>
-			<AskProduct product={product} />
-		</section>
 
 		{more.length > 0 && (
 			<section class="more" aria-labelledby="more">
@@ -225,56 +198,6 @@ const ld = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 	.info > section {
 		margin-top: 2.5rem;
 	}
-	.qa {
-		display: grid;
-		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-		gap: clamp(1.5rem, 5vw, 4.5rem);
-		align-items: start;
-		margin-top: clamp(4rem, 8vw, 6rem);
-	}
-	.qa h2 {
-		font-size: clamp(1.5rem, 3vw, 2rem);
-	}
-	.faq {
-		margin-top: 1rem;
-		border-top: 1px solid var(--greyboard);
-	}
-	details {
-		border-bottom: 1px solid var(--greyboard);
-	}
-	summary {
-		cursor: pointer;
-		list-style: none;
-		display: flex;
-		justify-content: space-between;
-		gap: 1rem;
-		padding-block: 0.9rem;
-		font-weight: 600;
-		font-size: 1.05rem;
-	}
-	summary::-webkit-details-marker {
-		display: none;
-	}
-	summary::after {
-		content: '+';
-		font: 700 1.4rem/1 var(--font-display);
-		color: var(--cloth);
-	}
-	details[open] summary::after {
-		content: '\2013';
-	}
-	details p {
-		padding-bottom: 1rem;
-		color: var(--ink-soft);
-		max-width: 38rem;
-	}
-	.soft {
-		color: var(--ink-soft);
-	}
-	.policy {
-		margin-top: 1rem;
-		font-size: 0.95rem;
-	}
 	.more {
 		margin-top: clamp(4rem, 8vw, 6rem);
 	}
@@ -284,9 +207,6 @@ const ld = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 	}
 	@media (max-width: 52rem) {
 		.product,
-		.qa {
-			grid-template-columns: 1fr;
-		}
 		.media {
 			position: static;
 		}
