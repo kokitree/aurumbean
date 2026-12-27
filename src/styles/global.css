@@ -133,7 +133,7 @@ a:hover {
 /* Prices are the loudest type on the page. The symbol sits small at cap height. */
 .price {
 	font-family: var(--font-display);
-	font-weight: 700;
+	font-weight: 500;
 	font-variant-numeric: lining-nums tabular-nums;
 	letter-spacing: -0.03em;
 	line-height: 1;
