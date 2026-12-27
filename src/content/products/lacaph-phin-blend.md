@@ -1,6 +1,6 @@
 ---
 title: Lacàph Phin Blend
-price: 24.90
+price: 8
 currency: USD
 image: /products/lacaph-phin-blend.png
 imageAlt: High-quality Robusta beans grown in the fertile red basalt soil of Ðắk Nông Province
