@@ -2,7 +2,6 @@
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import Price from '../../components/Price.astro';
-import BuyBox from '../../components/BuyBox.astro';
 import ProductGrid from '../../components/ProductGrid.astro';
 import { store } from '../../data/store';
 import { url, categoryLabel, sortProducts, buyState, type Product } from '../../lib/shop';
@@ -73,8 +72,6 @@ const ld = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
 					<span class="avail">{d.soldOut ? 'Sold out' : d.specs.find((s) => s.label === 'Lead time')?.value ?? 'In stock'}</span>
 				</div>
 				<p class="summary">{d.summary}</p>
-
-				<BuyBox product={product} />
 
 				<div class="desc prose">
 					<Content />
