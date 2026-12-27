@@ -1,6 +1,6 @@
 ---
 title: Lacàph Vietnamese Phin Coffee Set
-price: 22
+price: 21.90
 currency: USD
 image: /products/lacaph-phin-combo.png
 imageAlt: The Lacàph Phin Combo
