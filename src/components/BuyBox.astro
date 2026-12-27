@@ -18,10 +18,7 @@ const price = formatPrice(product.data.price, product.data.currency);
 		</>
 	)}
 	{state.kind === 'demo' && (
-		<>
-			<span class="btn buy-btn" role="link" aria-disabled="true">Checkout not connected yet</span>
-			<p class="note"><strong>Demo store: checkout is not connected yet.</strong> The store owner pastes a Stripe Payment Link into this product's file to switch it on (<a href="https://github.com/fengyiqicoder/astro-ai-shop#set-up-stripe">README: Set up Stripe</a>).</p>
-		</>
+		<span class="btn buy-btn" role="link" aria-disabled="true">Checkout not connected yet</span>
 	)}
 	{state.kind === 'soldout' && (
 		<>
@@ -45,9 +42,6 @@ const price = formatPrice(product.data.price, product.data.currency);
 		font-size: 0.9rem;
 		color: var(--ink-soft);
 		max-width: 34rem;
-	}
-	.note strong {
-		color: var(--ink);
 	}
 	.test {
 		border-left: 3px solid var(--endpaper);
