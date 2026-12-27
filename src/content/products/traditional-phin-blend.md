@@ -21,6 +21,7 @@ Celebrating ‘cà phê phin’ nostalgia, for Traditional Phin Blend we dark ro
 Pack:
 
 > 250g:  $6.50
+
 > 1kg: $24.00 
 
 Brewing methods:
