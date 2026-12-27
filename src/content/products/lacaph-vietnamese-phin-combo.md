@@ -6,6 +6,7 @@ image: /products/lacaph-phin-combo.png
 imageAlt: The Lacàph Phin Combo
 summary: The Lacàph Phin Combo pairs the Signature Phin Blend’s rich
 category: bunledgifts
+featured: true
 order: 4
 specs:
   - { label: Length, value: "150 mm (6 inch)" }

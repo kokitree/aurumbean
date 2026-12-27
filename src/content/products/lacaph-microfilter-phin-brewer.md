@@ -6,6 +6,7 @@ image: /products/lacaph-microfilter-phin-brewer.png
 imageAlt: This Vietnamese Lacàph microfilter phin brewer allows you to make authentic Vietnamese coffee.
 summary: This Vietnamese Lacàph microfilter phin brewer allows you to make authentic Vietnamese coffee using the traditional filter method.
 category: brewinggear
+featured: true
 soldOut: false
 order: 3
 ---
