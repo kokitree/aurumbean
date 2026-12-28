@@ -51,7 +51,7 @@ const counts = store.categories.map((c) => ({ ...c, n: all.filter((p) => p.data.
 	</section>
 
 	<section class="wrap block" aria-labelledby="carefully curated coffee beans">
-		<h2 id="contents">Contents</h2>
+		<h2 id="contents">Browse our products</h2>
 		<ol class="toc">
 			{counts.map((c) => (
 				<li><a href={url(`/shop/category/${c.id}/`)}><span class="toc-name">{c.label}</span><span class="toc-dots" aria-hidden="true"></span><span class="toc-n">{c.n} {c.n === 1 ? 'item' : 'items'}</span></a></li>
