@@ -13,8 +13,8 @@ const price = formatPrice(product.data.price, product.data.currency);
 	{state.kind === 'buy' && (
 		<>
 			<a class="btn buy-btn" href={state.href} rel="noopener">Buy for {price}</a>
-			<p class="note">{store.checkout} Shipping and any tax are added on the Stripe page.</p>
-			{state.mode === 'test' && <p class="note test">Test checkout: use card 4242 4242 4242 4242, any future date and any CVC.</p>}
+			<p class="note">{store.checkout} Delivery </p>
+			{state.mode === 'test' && <p class="note test"> / </p>}
 		</>
 	)}
 	{state.kind === 'demo' && (

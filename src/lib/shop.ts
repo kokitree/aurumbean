@@ -81,7 +81,7 @@ export function askContext(p: Product): string {
 		``,
 		`PRODUCT`,
 		`Name: ${d.title}`,
-		`Price: ${formatPrice(d.price, d.currency)} (${d.currency}), before shipping and any tax`,
+		`Price: ${formatPrice(d.price, d.currency)} (${d.currency}), before delivery`,
 		`Availability: ${availability}`,
 		`Category: ${categoryLabel(d.category)}`,
 		`Summary: ${d.summary}`,
